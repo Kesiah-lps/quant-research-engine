@@ -1,0 +1,5 @@
+{"chart":{"result":[{"meta":{"currency":"USD","exchangeName":"NMS","gmtoffset":-18000,"longName":"Apple Inc."},
+"timestamp":[1700058600,1700145000,1700231400],
+"events":{"dividends":{"1700145000":{"amount":0.24,"date":1700145000}}},
+"indicators":{"quote":[{"open":[187.8,189.6,190.2],"high":[189.5,190.9,190.4],"low":[187.2,189.2,188.6],"close":[188.0,189.7,189.6],"volume":[53000000,46000000,50000000]}],
+"adjclose":[{"adjclose":[187.1,188.8,189.6]}]}}],"error":null}}

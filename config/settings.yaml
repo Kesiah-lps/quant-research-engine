@@ -1,0 +1,57 @@
+# Configuration non secrète du QRE. Les secrets vont dans .env.
+
+reporting_currency: EUR
+display_timezone: Europe/Paris
+cost_method: FIFO            # FIFO ou AVERAGE (coût moyen) — voir docs/DECISIONS.md
+
+# Univers initial (modifiable). Les symboles crypto suivent la convention Binance.
+universe:
+  crypto:
+    - {symbol: BTCUSDT, name: Bitcoin, quote: USDT, provider: binance}
+    - {symbol: ETHUSDT, name: Ethereum, quote: USDT, provider: binance}
+    - {symbol: SOLUSDT, name: Solana, quote: USDT, provider: binance}
+  equity_etf:
+    - {symbol: CW8.PA, name: Amundi MSCI World, currency: EUR, provider: yahoo, asset_class: etf}
+    - {symbol: AAPL, name: Apple, currency: USD, provider: yahoo, asset_class: equity}
+    - {symbol: SPY, name: SPDR S&P 500, currency: USD, provider: yahoo, asset_class: etf}
+
+benchmarks:
+  default: CW8.PA
+  crypto: BTCUSDT
+
+collection:
+  interval: 1d               # 1d pour démarrer ; 1h possible pour la crypto
+  history_days: 1500
+  refresh_minutes: 60        # rafraîchissement périodique (pas du temps réel)
+  max_staleness_hours:       # au-delà : donnée affichée comme "périmée"
+    crypto: 26
+    equity_etf: 96
+  http_timeout_s: 20
+  retries: 3
+
+fx:
+  provider: frankfurter      # taux de référence BCE, sans clé
+  # USDT est traité comme USD (hypothèse documentée, statut "estimé")
+  stablecoin_as_usd: [USDT, USDC]
+
+risk:
+  var_level: 0.95
+  var_horizon_days: 1
+  concentration_alert_weight: 0.40
+  drawdown_alert: -0.20
+
+backtest:
+  fee_bps: 10                # 0,10 % par transaction
+  slippage_bps: 5
+  initial_capital: 10000
+
+backup:
+  keep_last: 14
+  directory: backups
+
+# Paper trading : stratégies suivies prospectivement (argent fictif, aucun ordre réel)
+paper:
+  strategies:
+    - {strategy: sma_crossover, symbol: BTCUSDT, capital: 10000, params: {fast: 20, slow: 100}}
+    - {strategy: vol_target, symbol: BTCUSDT, capital: 10000, params: {target_vol: 0.30}}
+    - {strategy: ts_momentum, symbol: CW8.PA, capital: 10000, params: {lookback: 120}}

@@ -1,0 +1,8 @@
+date,account,type,symbol,quantity,price,amount,fees,currency,tax_withheld,split_ratio,reference,description
+2026-01-02,Test,DEPOSIT,,0,0,1000,0,EUR,0,,,Dépôt initial
+2026-01-02,Test,BUY,ABC,10,10,0,1,EUR,0,,,Achat 1
+2026-01-05,Test,BUY,ABC,10,20,0,1,EUR,0,,,Achat 2
+2026-01-06,Test,SELL,ABC,15,30,0,1.5,EUR,0,,,Vente partielle
+2026-01-07,Test,DIVIDEND,ABC,0,0,10,0,EUR,1.5,,,Dividende
+2026-01-08,Test,FEE,,0,0,2,0,EUR,0,,,Frais de garde
+2026-01-09,Test,SPLIT,ABC,0,0,0,0,EUR,0,2,,Split 1:2

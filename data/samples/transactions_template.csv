@@ -1,0 +1,11 @@
+date,account,type,symbol,quantity,price,amount,fees,currency,tax_withheld,split_ratio,reference,description
+2026-01-02,Mon-Courtier,DEPOSIT,,,,1000,,EUR,,,,Virement initial
+2026-01-05,Mon-Courtier,BUY,CW8.PA,2,450.10,,1.99,EUR,,,,Achat ETF World
+2026-03-14,Mon-Courtier,DIVIDEND,AAPL,,,3.60,,USD,0.54,,,"Dividende (brut 3.60 USD ; retenue 0.54)"
+2026-04-01,Mon-Courtier,SELL,CW8.PA,1,470.00,,1.99,EUR,,,,Vente partielle
+2026-04-02,Mon-Courtier,FEE,,,,4.50,,EUR,,,,Frais de garde
+2026-05-10,Mon-Exchange,DEPOSIT,,,,500,,USDT,,,,Dépôt stablecoin
+2026-05-11,Mon-Exchange,BUY,BTCUSDT,0.005,95000,,0.475,USDT,,,,Achat BTC
+2026-06-01,Mon-Exchange,INTEREST,,,,0.80,,USDT,,,,Intérêts épargne
+2026-06-15,Mon-Courtier,SPLIT,AAPL,,,,,USD,,4,,Split 1 pour 4
+2026-07-01,Mon-Courtier,WITHDRAWAL,,,,200,,EUR,,,,Retrait vers compte courant

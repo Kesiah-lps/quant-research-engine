@@ -1,0 +1,99 @@
+date,account,type,symbol,quantity,price,amount,fees,currency,tax_withheld,split_ratio,reference,description
+2023-08-17,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,10000.0,0.0,EUR,0.0,,,Virement initial
+2023-08-18,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,12.0,381.720873,0.0,4.5,EUR,0.0,,,
+2023-08-18,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,5000.0,0.0,USD,0.0,,,Dépôt USD
+2023-08-21,DEMO-Courtier-PEA-CTO,BUY,AAPL,15.0,147.475011,0.0,2.0,USD,0.0,,,
+2023-08-22,DEMO-Courtier-PEA-CTO,BUY,SPY,5.0,399.734066,0.0,2.0,USD,0.0,,,
+2023-08-22,DEMO-Exchange-Crypto,DEPOSIT,,0.0,0.0,9000.0,0.0,USDT,0.0,,,Dépôt stablecoin
+2023-08-23,DEMO-Exchange-Crypto,BUY,BTCUSDT,0.1,31496.071694,0.0,3.15,USDT,0.0,,,
+2023-08-23,DEMO-Exchange-Crypto,BUY,ETHUSDT,1.0,1941.98139,0.0,1.94,USDT,0.0,,,
+2023-09-16,DEMO-Exchange-Crypto,BUY,SOLUSDT,20.0,25.464923,0.0,0.51,USDT,0.0,,,
+2023-09-16,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2023-10-16,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2023-11-09,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2023-11-10,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,355.316849,0.0,1.0,EUR,0.0,,,
+2023-11-13,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2023-11-15,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2023-12-15,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-01-14,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-02-06,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2024-02-07,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,376.592601,0.0,1.0,EUR,0.0,,,
+2024-02-08,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2024-02-09,DEMO-Courtier-PEA-CTO,DIVIDEND,SPY,0.0,0.0,8.0,0.0,USD,1.2,,,Distribution
+2024-02-13,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-03-04,DEMO-Exchange-Crypto,BUY,BTCUSDT,0.05,28529.817752,0.0,1.43,USDT,0.0,,,
+2024-03-14,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-04-13,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-05-03,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2024-05-06,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,405.8883,0.0,1.0,EUR,0.0,,,
+2024-05-07,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2024-05-13,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-06-12,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-07-12,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-07-31,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2024-08-01,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,371.370996,0.0,1.0,EUR,0.0,,,
+2024-08-02,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2024-08-05,DEMO-Courtier-PEA-CTO,DIVIDEND,SPY,0.0,0.0,8.0,0.0,USD,1.2,,,Distribution
+2024-08-11,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-09-10,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-10-10,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-10-28,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2024-10-29,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,429.247394,0.0,1.0,EUR,0.0,,,
+2024-10-30,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2024-11-09,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2024-12-09,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-01-08,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-01-23,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2025-01-24,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,451.015594,0.0,1.0,EUR,0.0,,,
+2025-01-27,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2025-01-28,DEMO-Courtier-PEA-CTO,DIVIDEND,SPY,0.0,0.0,8.0,0.0,USD,1.2,,,Distribution
+2025-02-07,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-03-09,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-04-08,DEMO-Courtier-PEA-CTO,SELL,AAPL,5.0,97.352675,0.0,2.0,USD,0.0,,,Prise de bénéfices
+2025-04-08,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-04-22,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2025-04-22,DEMO-Courtier-PEA-CTO,FEE,,0.0,0.0,12.0,0.0,EUR,0.0,,,Frais de tenue de compte
+2025-04-23,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,461.287803,0.0,1.0,EUR,0.0,,,
+2025-04-24,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2025-05-06,DEMO-Courtier-PEA-CTO,WITHDRAWAL,,0.0,0.0,500.0,0.0,EUR,0.0,,,Retrait
+2025-05-08,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-06-07,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-07-07,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-07-18,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2025-07-21,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,470.943533,0.0,1.0,EUR,0.0,,,
+2025-07-22,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2025-07-23,DEMO-Courtier-PEA-CTO,DIVIDEND,SPY,0.0,0.0,8.0,0.0,USD,1.2,,,Distribution
+2025-08-06,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-09-05,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-10-05,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-10-15,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2025-10-16,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,899.62577,0.0,1.0,EUR,0.0,,,
+2025-10-17,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2025-11-04,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-12-04,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2025-12-04,DEMO-Exchange-Crypto,SELL,BTCUSDT,0.08,25825.630652,0.0,2.07,USDT,0.0,,,
+2026-01-03,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-01-12,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2026-01-13,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,923.265954,0.0,1.0,EUR,0.0,,,
+2026-01-14,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2026-01-15,DEMO-Courtier-PEA-CTO,DIVIDEND,SPY,0.0,0.0,8.0,0.0,USD,1.2,,,Distribution
+2026-02-02,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-03-04,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-04-03,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-04-09,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2026-04-10,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,1090.607845,0.0,1.0,EUR,0.0,,,
+2026-04-13,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2026-05-03,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-06-02,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-07-02,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-07-07,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2026-07-08,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,1160.561099,0.0,1.0,EUR,0.0,,,
+2026-07-09,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2026-07-10,DEMO-Courtier-PEA-CTO,DIVIDEND,SPY,0.0,0.0,8.0,0.0,USD,1.2,,,Distribution
+2026-08-01,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-08-31,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-09-30,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
+2026-10-02,DEMO-Courtier-PEA-CTO,DEPOSIT,,0.0,0.0,600.0,0.0,EUR,0.0,,,Apport programmé
+2026-10-05,DEMO-Courtier-PEA-CTO,BUY,CW8.PA,1.0,1073.681882,0.0,1.0,EUR,0.0,,,
+2026-10-06,DEMO-Courtier-PEA-CTO,DIVIDEND,AAPL,0.0,0.0,3.6,0.0,USD,0.54,,,Dividende trimestriel
+2026-10-30,DEMO-Exchange-Crypto,INTEREST,,0.0,0.0,1.5,0.0,USDT,0.0,,,Intérêts staking/épargne
